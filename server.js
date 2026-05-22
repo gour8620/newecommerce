@@ -1,5 +1,8 @@
 const express = require("express");
 const dotenv = require("dotenv");
+const cartRoutes = require("./routes/cartRoutes");
+
+dotenv.config();
 
 const app = express();
 
@@ -24,7 +27,7 @@ const productRoutes = require("./routes/productRoutes");
 app.use("/api/auth", authRoutes);
 
 app.use("/api/products", productRoutes);
-
+app.use("/api/cart", cartRoutes);
 
 
 // Server
